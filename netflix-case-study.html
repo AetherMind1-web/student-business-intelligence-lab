@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A business strategy case study examining Netflix's transformation from DVD rentals to global streaming.">
+<title>Netflix Case Study | Student Business Intelligence Lab</title>
+<style>
+:root {
+  --navy:#14243A;
+  --deep:#091729;
+  --teal:#16A6A1;
+  --gold:#D6B878;
+  --white:#F5F6F8;
+  --muted:#AAB7C7;
+  --panel:#192D45;
+}
+* {box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body {background:var(--deep);color:var(--white);font-family:Arial,sans-serif;line-height:1.7}
+a {color:var(--teal)}
+header {padding:16px 7%;background:var(--navy);display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo {font-weight:bold;letter-spacing:1px}
+.logo span {color:var(--teal)}
+nav {display:flex;gap:16px;flex-wrap:wrap;font-size:13px}
+nav a {color:var(--muted);text-decoration:none}
+.hero {padding:85px 8%;background:linear-gradient(130deg,#14243A,#0b263b);text-align:center}
+.eyebrow,.label {color:var(--teal);letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:bold}
+h1 {font-size:clamp(34px,6vw,58px);line-height:1.15;margin:18px auto;max-width:900px}
+.hero p {color:var(--muted);max-width:700px;margin:auto}
+.hero .meta {font-size:12px;margin-top:22px;color:var(--gold)}
+section {padding:65px 8%}
+h2 {font-size:clamp(25px,4vw,36px);margin:10px 0 20px}
+h3 {margin-bottom:10px}
+p {color:var(--muted);margin:10px 0}
+.grid {display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card {background:var(--panel);padding:23px;border:1px solid #ffffff16;border-radius:9px}
+.card strong {color:var(--gold)}
+.dark {background:var(--navy)}
+.timeline {border-left:2px solid var(--teal);padding-left:24px;margin:25px 0}
+.event {margin:0 0 28px;position:relative}
+.event:before {content:"";position:absolute;left:-31px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--teal)}
+.event b {color:var(--gold)}
+table {width:100%;border-collapse:collapse;margin:22px 0;font-size:14px}
+th,td {padding:13px;text-align:left;border-bottom:1px solid #ffffff20}
+th {color:var(--teal);background:#ffffff08}
+td {color:var(--muted)}
+.chart {display:flex;align-items:end;gap:22px;height:190px;padding:20px 8px 0;border-bottom:1px solid #ffffff55;margin:20px 0}
+.bar-wrap {height:100%;flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:8px}
+.bar {width:65%;max-width:90px;background:linear-gradient(var(--teal),#176e78);border-radius:5px 5px 0 0}
+.bar-wrap span {font-size:12px;color:var(--muted)}
+.bar-wrap small {font-size:11px;color:var(--gold)}
+.note {font-size:12px;border-left:3px solid var(--gold);padding:12px;background:#ffffff08}
+ul {padding-left:22px;color:var(--muted)}
+li {margin:9px 0}
+footer {background:#06111F;text-align:center;padding:30px;color:var(--muted);font-size:12px}
+.btn {display:inline-block;background:var(--teal);color:var(--deep);padding:11px 20px;text-decoration:none;font-weight:bold;border-radius:5px;margin-top:20px}
+@media(max-width:750px) {
+ .grid {grid-template-columns:1fr}
+ section {padding:48px 6%}
+ header {padding:15px 6%}
+ table {font-size:12px}
+ th,td {padding:9px 5px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" style="color:white;text-decoration:none">SBIL<span>.</span></a>
+ <nav>
+  <a href="index.html">Home</a>
+  <a href="#overview">Overview</a>
+  <a href="#transformation">Transformation</a>
+  <a href="#strategy">Strategy</a>
+  <a href="#finance">Finance</a>
+  <a href="#lessons">Lessons</a>
+ </nav>
+</header>
+
+<div class="hero">
+ <div class="eyebrow">Business Case Study No. 001</div>
+ <h1>Netflix: The Strategy Behind a Digital Business Transformation</h1>
+ <p>How a DVD rental company reinvented its business model, embraced streaming and developed a global entertainment platform.</p>
+ <div class="meta">BUSINESS STRATEGY · DIGITAL INNOVATION · FINANCIAL ANALYSIS</div>
+</div>
+
+<section id="overview">
+ <div class="label">01 / Company Overview</div>
+ <h2>Understanding Netflix</h2>
+ <p>Netflix began as a DVD rental business in 1997. It later introduced subscription-based DVD services, launched online streaming in 2007 and expanded into original programming. Its evolution illustrates how a company can redesign its business model as technology and consumer behaviour change.</p>
+ <div class="grid">
+  <div class="card"><strong>1997</strong><h3>Founded</h3><p>Netflix was established as a DVD rental business.</p></div>
+  <div class="card"><strong>2007</strong><h3>Streaming launch</h3><p>The company introduced internet video streaming.</p></div>
+  <div class="card"><strong>2013</strong><h3>Original programming</h3><p>Original series became an important part of its content strategy.</p></div>
+ </div>
+</section>
+
+<section class="dark" id="transformation">
+ <div class="label">02 / Business Transformation</div>
+ <h2>From Physical Distribution to Digital Access</h2>
+ <p>Netflix's transformation was not simply a change in technology. It changed how customers accessed entertainment and how the company delivered value.</p>
+ <div class="timeline">
+  <div class="event"><b>1997 — DVD rental beginnings</b><p>Customers could rent films through a mail-based model.</p></div>
+  <div class="event"><b>2007 — Online streaming</b><p>Netflix introduced a digital viewing experience, reducing dependence on physical distribution.</p></div>
+  <div class="event"><b>2013 — Original content</b><p>Investment in original programming helped differentiate its service.</p></div>
+  <div class="event"><b>2023 — DVD service ends</b><p>Netflix discontinued its DVD-by-mail business and focused on streaming.</p></div>
+ </div>
+ <div class="note">Strategic interpretation: Netflix repeatedly adapted its delivery model instead of relying indefinitely on its original source of competitive advantage.</div>
+</section>
+
+<section id="strategy">
+ <div class="label">03 / Business Model & Strategy</div>
+ <h2>How Does Netflix Create Value?</h2>
+ <div class="grid">
+  <div class="card"><h3>Subscription revenue</h3><p>Customers pay recurring fees for access to content, with plans and pricing varying by market.</p></div>
+  <div class="card"><h3>Advertising</h3><p>Its ad-supported offering creates another revenue stream in markets where available.</p></div>
+  <div class="card"><h3>Content investment</h3><p>Original and licensed programming help attract and retain subscribers.</p></div>
+ </div>
+ <h2 style="margin-top:38px">SWOT Analysis</h2>
+ <div class="grid">
+  <div class="card"><h3>Strengths</h3><ul><li>Global brand recognition</li><li>Large content catalogue</li><li>Established streaming platform</li></ul></div>
+  <div class="card"><h3>Weaknesses</h3><ul><li>High content investment requirements</li><li>Dependence on subscriber engagement</li><li>Exposure to content performance risk</li></ul></div>
+  <div class="card"><h3>Opportunities</h3><ul><li>Advertising business</li><li>Games and live programming</li><li>International content opportunities</li></ul></div>
+  <div class="card"><h3>Threats</h3><ul><li>Strong streaming competitors</li><li>Changing consumer preferences</li><li>Rising production costs</li></ul></div>
+ </div>
+ <p class="note">SWOT is an independent analytical assessment for this case study, not a company-issued classification.</p>
+</section>
+
+<section class="dark" id="finance">
+ <div class="label">04 / Financial Perspective</div>
+ <h2>Revenue and Operating Income</h2>
+ <p>Netflix's reported financial results show growth in revenue and operating income between 2022 and 2024.</p>
+ <div class="card">
+  <h3>Annual revenue (US$ billions)</h3>
+  <div class="chart">
+   <div class="bar-wrap"><small>$31.6B</small><div class="bar" style="height:81%"></div><span>2022</span></div>
+   <div class="bar-wrap"><small>$33.7B</small><div class="bar" style="height:86%"></div><span>2023</span></div>
+   <div class="bar-wrap"><small>$39.0B</small><div class="bar" style="height:100%"></div><span>2024</span></div>
+  </div>
+  <h3>Reported financial data</h3>
+  <table>
+   <thead><tr><th>Year</th><th>Revenue</th><th>Operating income</th><th>Margin</th></tr></thead>
+   <tbody>
+    <tr><td>2022</td><td>$31.6B</td><td>$5.6B</td><td>18%</td></tr>
+    <tr><td>2023</td><td>$33.7B</td><td>$7.0B</td><td>21%</td></tr>
+    <tr><td>2024</td><td>$39.0B</td><td>$10.4B</td><td>27%</td></tr>
+   </tbody>
+  </table>
+  <p class="note">Figures are rounded. Operating margin is operating income divided by revenue. Financial years ended December 31. Source: Netflix 2024 Form 10-K.</p>
+ </div>
+ <h3 style="margin-top:30px">What does the data suggest?</h3>
+ <ul>
+  <li>Revenue increased across the three reported years.</li>
+  <li>Operating income grew faster than revenue over this period.</li>
+  <li>Operating margin improved from 18% to 27%.</li>
+ </ul>
+ <p>These figures show improved reported operating performance. They do not, by themselves, establish which individual strategy caused the improvement.</p>
+</section>
+
+<section id="lessons">
+ <div class="label">05 / Strategic Lessons</div>
+ <h2>What Can Businesses Learn?</h2>
+ <div class="grid">
+  <div class="card"><h3>Adapt early</h3><p>Business models must evolve when technology and customer behaviour change.</p></div>
+  <div class="card"><h3>Understand customers</h3><p>Convenience and accessibility can reshape the value customers expect.</p></div>
+  <div class="card"><h3>Differentiate</h3><p>Distinctive products and experiences can help a company compete.</p></div>
+ </div>
+ <h2 style="margin-top:40px">Conclusion</h2>
+ <p>Netflix's evolution demonstrates the strategic importance of adaptation, business model innovation and long-term investment. Its journey also highlights the financial challenges of operating in a content-intensive, competitive industry.</p>
+</section>
+
+<section class="dark">
+ <div class="label">06 / References & Methodology</div>
+ <h2>Sources and Further Reading</h2>
+ <ul>
+  <li><a href="https://ir.netflix.net/financials/annual-reports-and-proxies/" target="_blank" rel="noopener">Netflix Investor Relations — Annual Reports</a></li>
+  <li><a href="https://www.sec.gov/Archives/edgar/data/1065280/000106528025000044/nflx-20241231.htm" target="_blank" rel="noopener">Netflix 2024 Form 10-K — SEC filing</a></li>
+  <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4304378" target="_blank" rel="noopener">Netflix: Dynamic Capabilities for Global Success — SAGE Business Cases</a></li>
+ </ul>
+ <p class="note">This is an independent educational case study. Company-reported financial figures are identified separately from the author's strategic interpretations. Financial figures cover 2022–2024 and are not current-year results.</p>
+ <p style="margin-top:20px">Prepared for the Student Business Intelligence Lab · Business Strategy Research Series · Case Study 001</p>
+</section>
+
+<footer>
+ <strong>STUDENT BUSINESS INTELLIGENCE LAB</strong>
+ <p>Business | Technology | Finance</p>
+ <p>Think Beyond Ideas. Build Beyond Boundaries.</p>
+ <p>© 2026 Student Business Intelligence Lab</p>
+ <a class="btn" href="index.html">Back to Main Website</a>
+</footer>
+
+</body>
+   </html>
+     
