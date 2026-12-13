@@ -1,25 +1,18 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://aethermind1-web.github.io/student-business-intelligence-lab/</loc>
   </url>
-
   <url>
     <loc>https://aethermind1-web.github.io/student-business-intelligence-lab/case-studies.html</loc>
   </url>
-
   <url>
     <loc>https://aethermind1-web.github.io/student-business-intelligence-lab/research.html</loc>
   </url>
-
   <url>
     <loc>https://aethermind1-web.github.io/student-business-intelligence-lab/netflix-case-study.html</loc>
   </url>
-
   <url>
     <loc>https://aethermind1-web.github.io/student-business-intelligence-lab/tesla-case-study.html</loc>
   </url>
-
 </urlset>
