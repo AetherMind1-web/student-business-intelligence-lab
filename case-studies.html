@@ -1,0 +1,552 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Case Studies Library | The Curious Strategist</title>
+
+<style>
+:root {
+  --navy:#14243A;
+  --teal:#16A6A1;
+  --gold:#D6B878;
+  --white:#F5F6F8;
+  --text:#263548;
+  --muted:#718096;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  font-family:Arial,sans-serif;
+  background:var(--white);
+  color:var(--text);
+  line-height:1.7;
+}
+
+header {
+  background:var(--navy);
+  color:white;
+  padding:55px 7%;
+  border-bottom:5px solid var(--teal);
+}
+
+.brand {
+  color:var(--gold);
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+
+header h1 {
+  font-size:clamp(30px,5vw,46px);
+  line-height:1.2;
+  margin:18px 0;
+}
+
+header p {
+  max-width:700px;
+  color:#DCE5EF;
+}
+
+nav {
+  background:white;
+  padding:15px 7%;
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  border-bottom:1px solid #ddd;
+}
+
+nav a {
+  color:var(--navy);
+  text-decoration:none;
+  font-size:13px;
+  font-weight:bold;
+}
+
+.container {
+  max-width:1100px;
+  margin:auto;
+  padding:40px 6%;
+}
+
+.intro {
+  margin-bottom:30px;
+}
+
+.intro h2 {
+  color:var(--navy);
+  font-size:26px;
+  margin-bottom:8px;
+}
+
+.intro p {
+  color:var(--muted);
+}
+
+.stats {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:15px;
+  margin:30px 0;
+}
+
+.stat {
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  border:1px solid #E1E6EB;
+}
+
+.stat strong {
+  display:block;
+  color:var(--teal);
+  font-size:28px;
+}
+
+.stat span {
+  font-size:13px;
+  color:var(--muted);
+}
+
+.search-box {
+  margin:30px 0 18px;
+}
+
+.search-box input {
+  width:100%;
+  padding:15px;
+  border:1px solid #CDD5DF;
+  border-radius:8px;
+  font-size:15px;
+  outline:none;
+}
+
+.search-box input:focus {
+  border-color:var(--teal);
+}
+
+.filters {
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:30px;
+}
+
+.filter {
+  padding:9px 16px;
+  border:1px solid #CBD5E1;
+  background:white;
+  color:var(--navy);
+  border-radius:25px;
+  cursor:pointer;
+  font-weight:bold;
+  font-size:12px;
+}
+
+.filter.active,
+.filter:hover {
+  background:var(--teal);
+  color:white;
+  border-color:var(--teal);
+}
+
+.section-title {
+  color:var(--navy);
+  font-size:23px;
+  margin-bottom:20px;
+}
+
+.library {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:22px;
+}
+
+.study-card {
+  background:white;
+  border:1px solid #E1E6EB;
+  border-radius:12px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 5px 18px rgba(20,36,58,.05);
+  transition:transform .2s,box-shadow .2s;
+}
+
+.study-card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px rgba(20,36,58,.10);
+}
+
+.card-banner {
+  background:var(--navy);
+  color:white;
+  padding:27px;
+  min-height:130px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.card-icon {
+  font-size:38px;
+}
+
+.card-banner span {
+  color:var(--gold);
+  font-size:11px;
+  letter-spacing:1px;
+  font-weight:bold;
+}
+
+.card-content {
+  padding:23px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+
+.card-content h3 {
+  color:var(--navy);
+  font-size:20px;
+  margin-bottom:10px;
+}
+
+.card-content p {
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:18px;
+}
+
+.category {
+  display:inline-block;
+  color:#087E7A;
+  background:#E5F5F3;
+  padding:5px 10px;
+  border-radius:20px;
+  font-size:11px;
+  font-weight:bold;
+  margin-bottom:13px;
+  align-self:flex-start;
+}
+
+.read-link {
+  margin-top:auto;
+  display:inline-block;
+  background:var(--teal);
+  color:white;
+  padding:11px 15px;
+  text-decoration:none;
+  border-radius:6px;
+  text-align:center;
+  font-size:13px;
+  font-weight:bold;
+}
+
+.read-link:hover {
+  background:#108C88;
+}
+
+.upcoming {
+  border:2px dashed #B8C4D0;
+  background:#F9FAFB;
+  justify-content:center;
+  text-align:center;
+  min-height:310px;
+}
+
+.upcoming .card-content {
+  align-items:center;
+  justify-content:center;
+}
+
+.upcoming .card-icon {
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.status {
+  color:#8B6D29;
+  background:#F8F0DC;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:11px;
+  font-weight:bold;
+}
+
+.empty {
+  display:none;
+  padding:30px;
+  text-align:center;
+  color:var(--muted);
+  background:white;
+  border-radius:10px;
+  margin:20px 0;
+}
+
+.research-note {
+  background:var(--navy);
+  color:white;
+  padding:30px;
+  border-radius:12px;
+  margin-top:45px;
+}
+
+.research-note h2 {
+  color:var(--gold);
+  margin-bottom:10px;
+}
+
+.research-note p {
+  color:#DCE5EF;
+}
+
+footer {
+  background:var(--navy);
+  color:#DCE5EF;
+  text-align:center;
+  padding:30px 6%;
+  font-size:13px;
+  margin-top:45px;
+}
+
+footer strong {
+  color:var(--gold);
+}
+
+.back {
+  display:inline-block;
+  margin-top:30px;
+  color:var(--teal);
+  font-weight:bold;
+  text-decoration:none;
+}
+
+@media(max-width:600px) {
+  header {padding:40px 6%}
+  .container {padding:30px 5%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">THE CURIOUS STRATEGIST</div>
+  <h1>Business Case Studies Library</h1>
+  <p>
+    Explore independent business research, strategic analysis
+    and insights into companies shaping modern industries.
+  </p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="case-studies.html">Case Studies</a>
+  <a href="index.html#projects">Projects</a>
+  <a href="index.html#about">About</a>
+</nav>
+
+<main class="container">
+
+<section class="intro">
+  <h2>Explore the Research Library</h2>
+  <p>
+    An independent student-led collection exploring business
+    strategy, technology, finance and innovation.
+  </p>
+</section>
+
+<section class="stats">
+  <div class="stat">
+    <strong>02</strong>
+    <span>Published Case Studies</span>
+  </div>
+  <div class="stat">
+    <strong>04</strong>
+    <span>Research Categories</span>
+  </div>
+  <div class="stat">
+    <strong>∞</strong>
+    <span>Ideas to Explore</span>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Find a Case Study</h2>
+
+  <div class="search-box">
+    <input
+      type="search"
+      id="searchInput"
+      placeholder="Search companies, topics or strategies..."
+      aria-label="Search case studies">
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="strategy">Business Strategy</button>
+    <button class="filter" data-filter="technology">Technology</button>
+    <button class="filter" data-filter="digital">Digital Transformation</button>
+    <button class="filter" data-filter="finance">Finance</button>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Published Case Studies</h2>
+
+  <div class="library" id="studyLibrary">
+
+    <article class="study-card"
+      data-category="digital strategy finance"
+      data-search="netflix digital transformation business model streaming strategy financial performance">
+
+      <div class="card-banner">
+        <div class="card-icon">🎬</div>
+        <div>
+          <span>CASE STUDY 01</span>
+          <h3 style="color:white">NETFLIX</h3>
+        </div>
+      </div>
+
+      <div class="card-content">
+        <span class="category">Digital Transformation</span>
+        <h3>The Strategy Behind a Digital Business Transformation</h3>
+        <p>
+          Explore Netflix's business model, strategic decisions,
+          financial performance and competitive advantage.
+        </p>
+        <a href="netflix-case-study.html" class="read-link">
+          READ CASE STUDY →
+        </a>
+      </div>
+    </article>
+
+    <article class="study-card"
+      data-category="strategy technology finance"
+      data-search="tesla innovation competitive advantage electric vehicles technology business model financial performance">
+
+      <div class="card-banner">
+        <div class="card-icon">⚡</div>
+        <div>
+          <span>CASE STUDY 02</span>
+          <h3 style="color:white">TESLA</h3>
+        </div>
+      </div>
+
+      <div class="card-content">
+        <span class="category">Innovation & Strategy</span>
+        <h3>Innovation & Competitive Advantage</h3>
+        <p>
+          Examine Tesla's technology, business model,
+          competitive positioning and financial performance.
+        </p>
+        <a href="tesla-case-study.html" class="read-link">
+          READ CASE STUDY →
+        </a>
+      </div>
+    </article>
+
+    <article class="study-card upcoming"
+      data-category="strategy technology finance digital"
+      data-search="upcoming future research case studies">
+
+      <div class="card-content">
+        <div class="card-icon">🔍</div>
+        <h3>More Research Coming Soon</h3>
+        <p>
+          New company analyses, financial research and
+          strategic investigations will be added here.
+        </p>
+        <span class="status">CONTENT IN DEVELOPMENT</span>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="empty" id="emptyMessage">
+    No matching case studies found. Try another search.
+  </div>
+</section>
+
+<section class="research-note">
+  <h2>Beyond Business Ideas. Into Business Thinking.</h2>
+  <p>
+    This library is part of an independent student research
+    initiative focused on understanding how companies operate,
+    compete, innovate and create value.
+  </p>
+  <p>
+    Every case study is an opportunity to investigate a business
+    problem, examine evidence and develop strategic insights.
+  </p>
+</section>
+
+<a href="index.html" class="back">← Return to Main Website</a>
+
+</main>
+
+<footer>
+  <p><strong>THE CURIOUS STRATEGIST</strong></p>
+  <p>Student Business Intelligence Lab</p>
+  <p>Business | Technology | Finance</p>
+  <p>Think Beyond Ideas. Build Beyond Boundaries.</p>
+  <p>© 2026 Independent Student Research Project</p>
+</footer>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+const cards = document.querySelectorAll(".study-card");
+const filterButtons = document.querySelectorAll(".filter");
+const emptyMessage = document.getElementById("emptyMessage");
+
+let activeFilter = "all";
+
+function filterStudies() {
+  const query = searchInput.value.toLowerCase().trim();
+  let visibleCount = 0;
+
+  cards.forEach(card => {
+    const category = card.dataset.category;
+    const searchText = card.dataset.search.toLowerCase();
+    const matchesSearch = searchText.includes(query);
+    const matchesCategory =
+      activeFilter === "all" ||
+      category.split(" ").includes(activeFilter);
+
+    const visible = matchesSearch && matchesCategory;
+
+    card.style.display = visible ? "flex" : "none";
+
+    if (visible) visibleCount++;
+  });
+
+  emptyMessage.style.display =
+    visibleCount === 0 ? "block" : "none";
+}
+
+searchInput.addEventListener("input", filterStudies);
+
+filterButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    filterButtons.forEach(item =>
+      item.classList.remove("active")
+    );
+
+    button.classList.add("active");
+    activeFilter = button.dataset.filter;
+    filterStudies();
+  });
+});
+</script>
+
+</body>
+  </html>
+  
