@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://aethermind1-web.github.io/student-business-intelligence-lab/sitemap.xml
